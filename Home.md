@@ -3,7 +3,7 @@ WIKI DE PROJETO
 
 * FLÁVIO KENZO NISHIYAMA | TIA: 32031890
 * FORMAÇÃO ACADÊMICA: 
-> Ensino Médio Completo - ETEC Prof. Basilides de Godoy; 
+> Ensino Médio Completo - ETEC Prof. Basilides de Godoy 
 > Ensino Superior - Universidade Presbiteriana Mackenzie – Bacharel em Ciência da Computação
 * ATUAÇÃO PROFISSIONAL: nenhuma
 * INTERESSES PESSOAIS: desenho e videogames
@@ -11,7 +11,7 @@ WIKI DE PROJETO
 
 * GUILHERME DA COSTA SAMPAIO PINTO | TIA: 32011059
 * FORMAÇÃO ACADÊMICA:  
-> Ensino Médio Completo - Colégio Santa Clara; 
+> Ensino Médio Completo - Colégio Santa Clara 
 > Ensino Superior - Universidade Presbiteriana Mackenzie – Bacharel em Ciência da Computação
 * ATUAÇÃO PROFISSIONAL: nenhuma
 * INTERESSES PESSOAIS: esportes (tênis, muay thai, futebol, tênis de mesa), videogames e filmes
@@ -19,7 +19,7 @@ WIKI DE PROJETO
 
 * NICOLAS KANAMARU DE OLIVEIRA | TIA: 32050631
 * FORMAÇÃO ACADÊMICA:  
-> Ensino Médio Completo - Colégio Luiza de Marillac; 
+> Ensino Médio Completo - Colégio Luiza de Marillac 
 > Ensino Superior - Universidade Presbiteriana Mackenzie – Bacharel em Ciência da Computação
 * ATUAÇÃO PROFISSIONAL: estagiário de Infraestrutura de TI - Bradesco
 * INTERESSES PESSOAIS: esportes (taekwondo e música
