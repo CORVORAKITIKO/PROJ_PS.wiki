@@ -1,55 +1,55 @@
 WIKI DE PROJETO | MINI CURRÍCULOS E INTEGRANTES
 
 **FLÁVIO KENZO NISHIYAMA | TIA: 32031890**
-> Perfil no Moodle: [link](https://graduacao.mackenzie.br/user/profile.php?id=24942)
+> Perfil no Moodle [link](https://graduacao.mackenzie.br/user/profile.php?id=24942)
 
-* FORMAÇÃO ACADÊMICA: 
+* FORMAÇÃO ACADÊMICA
 > Ensino Médio Completo - ETEC Prof. Basilides de Godoy 
 
 > Ensino Superior - Universidade Presbiteriana Mackenzie – Bacharel em Ciência da Computação
-* ATUAÇÃO PROFISSIONAL: 
+* ATUAÇÃO PROFISSIONAL
 > nenhuma
-* INTERESSES PESSOAIS: 
+* INTERESSES PESSOAIS 
 > desenho 
 
 > videogames
-* ÁREAS DE INTERESSE: 
+* ÁREAS DE INTERESSE 
 > indefinido
 
 **GUILHERME DA COSTA SAMPAIO PINTO | TIA: 32011059**
-> Perfil no Moodle: [link](https://graduacao.mackenzie.br/user/profile.php?id=23482)
+> Perfil no Moodle [link](https://graduacao.mackenzie.br/user/profile.php?id=23482)
 
-* FORMAÇÃO ACADÊMICA:  
+* FORMAÇÃO ACADÊMICA 
 > Ensino Médio Completo - Colégio Santa Clara 
 
 > Ensino Superior - Universidade Presbiteriana Mackenzie – Bacharel em Ciência da Computação
-* ATUAÇÃO PROFISSIONAL: 
+* ATUAÇÃO PROFISSIONAL 
 > nenhuma
-* INTERESSES PESSOAIS: 
+* INTERESSES PESSOAIS 
 > esportes (tênis, muay thai, futebol, tênis de mesa) 
 
 > videogames
 
 > filmes
-* ÁREAS DE INTERESSE: 
+* ÁREAS DE INTERESSE 
 > desenvolvimento de software 
 
 > desenvolvimento web
 
 **NICOLAS KANAMARU DE OLIVEIRA | TIA: 32050631**
-> Perfil no Moodle: [link](https://graduacao.mackenzie.br/user/profile.php?id=9108)
+> Perfil no Moodle [link](https://graduacao.mackenzie.br/user/profile.php?id=9108)
 
-* FORMAÇÃO ACADÊMICA:  
+* FORMAÇÃO ACADÊMICA  
 > Ensino Médio Completo - Colégio Luiza de Marillac 
 
 > Ensino Superior - Universidade Presbiteriana Mackenzie – Bacharel em Ciência da Computação
-* ATUAÇÃO PROFISSIONAL: 
+* ATUAÇÃO PROFISSIONAL
 > estagiário de Infraestrutura de TI - Bradesco
-* INTERESSES PESSOAIS: 
+* INTERESSES PESSOAIS 
 > esportes (taekwondo) 
 
 > música
-* ÁREAS DE INTERESSE: 
+* ÁREAS DE INTERESSE 
 > cloud computing 
 
 > segurança da informação
