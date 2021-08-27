@@ -14,6 +14,7 @@ WIKI DE PROJETO | MINI CURRÍCULOS E INTEGRANTES
 * ÁREAS DE INTERESSE: 
 > indefinido
 
+
 **GUILHERME DA COSTA SAMPAIO PINTO | TIA: 32011059**
 * FORMAÇÃO ACADÊMICA:  
 > Ensino Médio Completo - Colégio Santa Clara 
@@ -31,6 +32,7 @@ WIKI DE PROJETO | MINI CURRÍCULOS E INTEGRANTES
 > desenvolvimento de software 
 
 > desenvolvimento web
+
 
 **NICOLAS KANAMARU DE OLIVEIRA | TIA: 32050631**
 * FORMAÇÃO ACADÊMICA:  
