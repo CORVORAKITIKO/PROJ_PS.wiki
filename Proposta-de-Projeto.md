@@ -10,7 +10,7 @@
 > poderão ter contato com instituições parceiras da ONG
 
 **ONG**
-> abrir a campanha
+> abrir campanhas
 
 >divulgar lista de itens direcionados a animal care
 
@@ -35,12 +35,18 @@
 
 >>> gera possibilidade de network
 
+> concessão de pontuação a doadores
+
+>> esta pontuação difere daquela dada aos voluntários
+
 **POSSIBILIDADES PARA DOADORES**
 > doar dinheiro para a ONG
 
-> doar o item presente na lista
+> doar algum(ns) item presente na lista
 
-> recebimento de pontuação de reconhecimento para estimular ações futuras
+> recebimento de pontuação para estimular ações futuras
+
+>> pontuação da desconto em serviços de empresas parceiras
 
 **POSSIBILIDADE PARA EMPRESAS PARCEIRAS**
 > contribuir à causa 
