@@ -9,8 +9,9 @@
 
 > poderão ter contato com instituições parceiras da ONG
 
-**ONGS**
+**ONG**
 > abrir a campanha
+>divulgar lista de itens direcionados a animal care
 
 > buscar voluntários
 
