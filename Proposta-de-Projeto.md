@@ -27,7 +27,7 @@
 
 > realiza o marketing de ONGs
 
-> recebe avaliação dos voluntários e divulga
+> recebe avaliação dos voluntários e recomenda
 
 >>  confere aos voluntário uma pontuação acumulativa para cada atuação em campanhas
 
