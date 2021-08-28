@@ -21,7 +21,7 @@
 > certificar o trabalho realizado pelo voluntariado
 
 **REDE SOCIAL**
-> intermediar ONGs, voluntários e doadores
+> intermediar ONGs, voluntários e parceiros
 
 > responsável pela divulgação de campanhas
 
