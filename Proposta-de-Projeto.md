@@ -1,13 +1,4 @@
 * Escolhemos o tema proposto de número 2, informaremos a adequação abaixo
-*Nosso projeto consistirá numa rede social em que doadores irão encontrar campanhas de ONGs animais, que possuem uma listagem de itens necessários para realizar seus cuidados
-
-**POSSIBILIDADES PARA DOADORES**
-> doar dinheiro para a ONG
-
-> doar o item presente na lista
-
-> recebimento de pontuação de reconhecimento para estimular ações futuras
-
 **VOLUNTARIADO**
 > realizar inscrição na campanha
 
@@ -15,9 +6,7 @@
 
 > informar disponibilidade
 
-
-**DESTINAÇÃO DAS CAMPANHAS**
-> foco em bem estar, saúde e resgate animal
+> poderão ter contato com instituições beneficentes parceiras da ONG
 
 **ONGS**
 > abrir a campanha
@@ -28,6 +17,8 @@
 
 > comprovar a doação de doadores
 
+> certificar o trabalho realizado pelo voluntariado
+
 **REDE SOCIAL**
 > intermediar ONGs, voluntários e doadores
 
@@ -37,4 +28,15 @@
 
 > realiza avaliação dos doadores e voluntários(pontuação)
 
-> disponibilização de possibilidade de network entre voluntários e empresas
+> > disponibilização de possibilidade de network entre voluntários e empresas
+
+**POSSIBILIDADES PARA DOADORES**
+> doar dinheiro para a ONG
+
+> doar o item presente na lista
+
+> recebimento de pontuação de reconhecimento para estimular ações futuras
+
+
+**DESTINAÇÃO DAS CAMPANHAS**
+> foco em bem estar, saúde e resgate animal
