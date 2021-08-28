@@ -25,11 +25,11 @@
 
 > responsável pela divulgação de campanhas
 
-> recomendação de ONGs e voluntários
+> realiza o marketing de ONGs
 
-> realiza avaliação dos doadores e voluntários(pontuação)
+> recebe avaliação dos voluntários e divulga
 
-> > disponibilização de possibilidade de network entre voluntários e empresas
+>>  possibilidade de network com parceiros
 
 **POSSIBILIDADES PARA DOADORES**
 > doar dinheiro para a ONG
