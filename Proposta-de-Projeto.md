@@ -12,7 +12,7 @@
 **ONG**
 > abrir campanhas
 
->divulgar lista de itens direcionados a animal care
+>divulgar lista de itens direcionados a animal-care
 
 > buscar voluntários
 
