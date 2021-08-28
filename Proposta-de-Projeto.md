@@ -40,6 +40,10 @@
 
 > recebimento de pontuação de reconhecimento para estimular ações futuras
 
+**POSSIBILIDADE PARA EMPRESAS PARCEIRAS**
+> contribuir à causa 
+
+> realizar network
 
 **DESTINAÇÃO DAS CAMPANHAS**
 > foco em bem estar, saúde e resgate animal
