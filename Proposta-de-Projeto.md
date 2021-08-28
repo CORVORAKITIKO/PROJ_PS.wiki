@@ -29,7 +29,9 @@
 
 > recebe avaliação dos voluntários e divulga
 
->>  possibilidade de network com parceiros
+>>  confere aos voluntário uma pontuação acumulativa para cada atuação em campanhas
+
+>>> gera possibilidade de network
 
 **POSSIBILIDADES PARA DOADORES**
 > doar dinheiro para a ONG
