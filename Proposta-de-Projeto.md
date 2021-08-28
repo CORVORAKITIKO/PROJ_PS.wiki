@@ -7,7 +7,7 @@
 
 > informar disponibilidade
 
-> poderão ter contato com instituições beneficentes parceiras da ONG
+> poderão ter contato com instituições parceiras da ONG
 
 **ONGS**
 > abrir a campanha
