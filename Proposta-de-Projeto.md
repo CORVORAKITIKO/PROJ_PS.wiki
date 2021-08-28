@@ -1,5 +1,5 @@
-* Escolhemos o temo proposto de número 2, informaremos a adequação abaixo
-*Nosso projeto consistirá numa rede social em que doadores irão encontrar campanhas de ONGs flavin que possuem uma listagem de itens necessários para realizar seus cuidados
+* Escolhemos o tema proposto de número 2, informaremos a adequação abaixo
+*Nosso projeto consistirá numa rede social em que doadores irão encontrar campanhas de ONGs animais, que possuem uma listagem de itens necessários para realizar seus cuidados
 
 **POSSIBILIDADES PARA DOADORES**
 > doar dinheiro para a ONG
