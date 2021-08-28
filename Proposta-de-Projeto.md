@@ -1,4 +1,5 @@
-* Escolhemos o tema proposto de número 2, informaremos a adequação abaixo
+* Escolhemos o tema proposto de número 2, informaremos a adequação abaixo:
+
 **VOLUNTARIADO**
 > realizar inscrição na campanha
 
