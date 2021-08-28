@@ -17,11 +17,7 @@
 
 
 **DESTINAÇÃO DAS CAMPANHAS**
-> foco em bem estar 
-
-> saúde
-
-> resgate animal
+> foco em bem estar, saúde e resgate animal
 
 **ONGS**
 > abrir a campanha
