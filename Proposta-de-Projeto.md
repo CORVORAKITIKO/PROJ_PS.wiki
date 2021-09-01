@@ -42,7 +42,7 @@
 **POSSIBILIDADES PARA DOADORES**
 > doar dinheiro para a ONG
 
-> doar algum(ns) item presente na lista
+> doar algum(ns) item(ns) presente na lista
 
 > recebimento de pontuação para estimular ações futuras
 
