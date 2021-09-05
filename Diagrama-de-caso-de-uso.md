@@ -1,0 +1,1 @@
+![](https://media.discordapp.net/attachments/840685638213828661/884220417512988682/Doador-ONG.PNG)
