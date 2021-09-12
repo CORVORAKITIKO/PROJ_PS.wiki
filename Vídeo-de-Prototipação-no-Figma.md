@@ -1,1 +1,1 @@
-[![Assista ao vídeo!](https://i.imgur.com/vKb2F1B.png)](https://youtu.be/JVQFyHn3x5M)
+[![Assista ao vídeo!](https://youtu.be/JVQFyHn3x5M)
