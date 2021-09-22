@@ -32,6 +32,8 @@
 
 > receber doação
 
+> receber candidaturas
+
 >> dinheiro - verificar transação
 
 >> item - enviar, por agendamento, empresa de transporte parceira retirar item na localidade informada
@@ -39,6 +41,8 @@
 > relatar doação ao Governo
 
 > emitir comprovante de doação para doadores, mediante solicitação
+
+> avaliar voluntários
 
 
 
