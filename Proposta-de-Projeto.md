@@ -1,17 +1,21 @@
 * Escolhemos o tema proposto de número 2, informaremos a adequação abaixo:
 
-**VOLUNTARIADO**
+**VOLUNTÁRIOS**
 > acessar rede social
 
 > criar conta 
 
 > candidatar-se
 
+> realizar trabalho voluntário
+
 >> enviar credenciais e documentos para validação
 
 > receber avaliação da ONG
 
 > receber propostas de empresas parceiras
+
+>> retornar resposta
 
 **ONG**
 > acessar rede social
