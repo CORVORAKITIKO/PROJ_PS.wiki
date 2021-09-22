@@ -1,57 +1,90 @@
 * Escolhemos o tema proposto de número 2, informaremos a adequação abaixo:
 
 **VOLUNTARIADO**
-> realizar inscrição na campanha
+> acessar rede social
 
-> submeter certificação de capacitação
+> criar conta 
 
-> informar disponibilidade
+> candidatar-se
 
-> poderão ter contato com instituições parceiras da ONG
+>> enviar credenciais e documentos para validação
+
+> receber avaliação da ONG
+
+> receber propostas de empresas parceiras
 
 **ONG**
+> acessar rede social
+
+> abrir conta
+
+> enviar credenciais para validação
+
+> afiliar-se
+
+>  informar empresas parceiras
+
 > abrir campanhas
 
->divulgar lista de itens direcionados a animal-care
+>> definir formas de doação
 
-> buscar voluntários
+>>> divulgar listas de doações e voluntariado
 
-> avaliar os voluntários
+> receber doação
 
-> comprovar a doação de doadores
+>> dinheiro - verificar transação
 
-> certificar o trabalho realizado pelo voluntariado
+>> item - enviar, por agendamento, empresa de transporte parceira retirar item na localidade informada
 
-**REDE SOCIAL**
-> intermediar ONGs, voluntários e parceiros
+> relatar doação ao Governo
 
-> responsável pela divulgação de campanhas
+> emitir comprovante de doação para doadores
 
-> realiza o marketing de ONGs
 
-> recebe avaliação dos voluntários e recomenda
 
->>  confere aos voluntário uma pontuação acumulativa para cada atuação em campanhas
+**DOADORES**
+> acessar rede social
 
->>> gera possibilidade de network
+> criar conta e afiliar-se
 
-> concessão de pontuação a doadores
+> selecionar forma de doação(dinheiro ou item)
 
->> esta pontuação difere daquela dada aos voluntários
+> realizar doação
 
-**POSSIBILIDADES PARA DOADORES**
-> doar dinheiro para a ONG
+>> dinheiro - realizar pagamento
 
-> doar algum(ns) item(ns) presente na lista
+>> item - realizar agendamento para a empresa de transporte parceira retirar na residência
 
-> recebimento de pontuação para estimular ações futuras
+> solicitar comprovante de doação
 
->> pontuação da desconto em serviços de empresas parceiras
+> declarar doação no IR para isenção
 
-**POSSIBILIDADE PARA EMPRESAS PARCEIRAS**
-> contribuir à causa 
 
-> realizar network
+**EMPRESAS PARCEIRAS**
+> acessar rede social 
+
+> abrir conta
+
+> comprovar parceria com a ONG
+
+> informar credenciais para validação
+
+> realizar doação
+
+> verificar avaliações dos voluntários
+
+>> contatar voluntários
+
+>>> realizar propostas de contratação
+
+**GOVERNO**
+> receber declaração de doações da ONG
+
+> registrar doações
+
+> receber solicitações de isenção do IR
+
+> conceder isenções
 
 **DESTINAÇÃO DAS CAMPANHAS**
 > foco em bem estar, saúde e resgate animal
