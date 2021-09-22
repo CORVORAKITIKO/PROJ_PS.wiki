@@ -38,7 +38,7 @@
 
 > relatar doação ao Governo
 
-> emitir comprovante de doação para doadores
+> emitir comprovante de doação para doadores, mediante solicitação
 
 
 
