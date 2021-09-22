@@ -1,4 +1,4 @@
-**SEGUE LINKS(provavelmente ficará distorcido pelo tamanho)**
+***ACESSE OS DIAGRAMAS PELOS LINKS ABAIXO***
 
 DIAGRAMA ONG ... [link](https://cdn.discordapp.com/attachments/890227508199428150/890227561370624031/ONG.png)
 
