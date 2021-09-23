@@ -108,9 +108,9 @@
 **GOVERNO**
 > realizar contribuição
 
-> registrar doações
-
 > receber declaração de doações da ONG
+
+> registrar doações
 
 > receber solicitações de isenção do IR
 
