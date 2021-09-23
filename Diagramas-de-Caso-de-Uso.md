@@ -2,7 +2,7 @@
 
 DIAGRAMA ONG ... [link](https://cdn.discordapp.com/attachments/890227508199428150/890695896344440953/ONG.png)
 
-DIAGRAMA VOLUNTÁRIO ... [link](https://cdn.discordapp.com/attachments/890227508199428150/890690216657039410/VOLUNTARIO.png)
+DIAGRAMA VOLUNTÁRIO ... [link](https://cdn.discordapp.com/attachments/890227508199428150/890696609170595860/VOLUNTARIO.png)
 
 DIAGRAMA DOADOR ... [link](https://cdn.discordapp.com/attachments/890227508199428150/890694365096325190/DOADOR.png)
 
