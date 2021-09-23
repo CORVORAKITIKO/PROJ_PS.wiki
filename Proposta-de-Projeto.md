@@ -24,7 +24,7 @@
 
 > abrir conta
 
-> enviar credenciais para validação
+> enviar documentação/credenciais para validação
 
 > realizar afiliação
 
@@ -89,15 +89,17 @@
 **EMPRESAS PARCEIRAS**
 > acessar rede social 
 
-> abrir conta
+> criar conta
 
 > comprovar parceria com a ONG
 
-> informar credenciais para validação
+>> informar documentação/credenciais para validação
 
-> realizar doação
+> realizar contribuição
 
-> verificar avaliações dos voluntários
+> acompanhar perfis de voluntários
+
+> verificar avaliações 
 
 >> contatar voluntários
 
