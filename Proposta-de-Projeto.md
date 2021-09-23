@@ -59,19 +59,31 @@
 **DOADORES**
 > acessar rede social
 
-> criar conta e afiliar-se
+> criar conta 
 
-> selecionar forma de doação(dinheiro ou item)
+> realizar afiliação
 
-> realizar doação
+>> enviar documentação
 
->> dinheiro - realizar pagamento
+> procurar campanha desejada
 
->> item - realizar agendamento para a empresa de transporte parceira retirar na residência
+> selecionar forma de doação
+
+> doar dinheiro
+
+>> selecionar forma de pagamento
+
+>> realizar pagamento
+
+> doar item
+
+>> agendar retirada do item
 
 > solicitar comprovante de doação
 
-> declarar doação no IR para isenção
+> declarar doação no IR 
+
+> solicitar isenção do IR
 
 
 **EMPRESAS PARCEIRAS**
