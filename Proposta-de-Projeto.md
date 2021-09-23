@@ -106,13 +106,19 @@
 >>> realizar propostas de contratação
 
 **GOVERNO**
-> receber declaração de doações da ONG
+> realizar contribuição
 
 > registrar doações
 
+> receber declaração de doações da ONG
+
 > receber solicitações de isenção do IR
 
-> conceder isenções
+> analisar solicitações
+
+>> conceder isenção
+
+>> negar isenção
 
 **DESTINAÇÃO DAS CAMPANHAS**
 > foco em bem estar, saúde e resgate animal
