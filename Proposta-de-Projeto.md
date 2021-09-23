@@ -5,17 +5,19 @@
 
 > criar conta 
 
-> candidatar-se
-
-> realizar trabalho voluntário
+> candidatar-se 
 
 >> enviar credenciais e documentos para validação
 
+> realizar contribuição
+
 > receber avaliação da ONG
 
-> receber propostas de empresas parceiras
+> receber contato de empresas parceiras
 
->> retornar resposta
+> receber propostas de contratação
+
+>> retornar proposta
 
 **ONG**
 > acessar rede social
