@@ -4,5 +4,7 @@ DIAGRAMA ONG ... [link](https://cdn.discordapp.com/attachments/89022750819942815
 
 DIAGRAMA VOLUNTÁRIO ... [link](https://cdn.discordapp.com/attachments/890227508199428150/890690216657039410/VOLUNTARIO.png)
 
+DIAGRAMA DOADOR ... [link](https://cdn.discordapp.com/attachments/890227508199428150/890693761313689670/DOADOR.png)
+
 ![](https://cdn.discordapp.com/attachments/840685638213828661/884220452074045480/Rede_Social.PNG)
 ![](https://cdn.discordapp.com/attachments/840685638213828661/884220470877102100/Voluntario-ONG.PNG)
