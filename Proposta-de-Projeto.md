@@ -26,31 +26,35 @@
 
 > enviar credenciais para validação
 
-> afiliar-se
-
->  informar empresas parceiras
+> realizar afiliação
 
 > abrir campanhas
 
 >> definir formas de doação
 
->>> divulgar listas de doações e voluntariado
+>> informar relação de empresas parceiras
 
-> receber doação
+>> divulgar lista de doação e vagas 
 
 > receber candidaturas
 
->> dinheiro - verificar transação
+>> avaliar voluntário após contribuição(na rede social)
 
->> item - enviar, por agendamento, empresa de transporte parceira retirar item na localidade informada
+> receber doação
 
-> relatar doação ao Governo
+>> receber dinheiro 
 
-> emitir comprovante de doação para doadores, mediante solicitação
+>>> validar transação
 
-> avaliar voluntários
+>> receber item 
 
+>>> processar agendamento de retirada
 
+>>> enviar empresa parceira para retirada
+
+> emitir comprovante de doação
+
+> registrar doação junto ao Governo
 
 **DOADORES**
 > acessar rede social
