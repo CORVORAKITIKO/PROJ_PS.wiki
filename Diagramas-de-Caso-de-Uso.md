@@ -1,6 +1,6 @@
 ***ACESSE OS DIAGRAMAS PELOS LINKS ABAIXO***
 
-DIAGRAMA ONG ... [link](https://cdn.discordapp.com/attachments/890227508199428150/890227561370624031/ONG.png)
+DIAGRAMA ONG ... [link](https://cdn.discordapp.com/attachments/890227508199428150/890695896344440953/ONG.png)
 
 DIAGRAMA VOLUNTÁRIO ... [link](https://cdn.discordapp.com/attachments/890227508199428150/890690216657039410/VOLUNTARIO.png)
 
