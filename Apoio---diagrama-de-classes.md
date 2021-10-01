@@ -1,0 +1,15 @@
+***IDENTIFICAÇÃO CLASSES***
+* Candidatos:
+>
+
+>
+
+>
+
+>
+
+>
+
+>
+
+>
