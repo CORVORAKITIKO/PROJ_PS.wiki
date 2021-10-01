@@ -1,5 +1,5 @@
 ***IDENTIFICAÇÃO CLASSES***
-* Candidatos:
+**Candidatos:**
 > Rede Social
 
 > Conta
