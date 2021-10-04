@@ -75,12 +75,6 @@
 
 >> senha
 
-* documentação
-
->> tipo
-
->> número
-
 * contribuição
 
 >> tipo
