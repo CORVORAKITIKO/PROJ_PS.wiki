@@ -71,32 +71,80 @@
 
 * conta
 
+>> usuário
+
+>> senha
+
 * documentação
+
+>> tipo
+
+>> número
 
 * contribuição
 
+>> tipo
+
 * avaliação
+
+>> nota
+
+>> comentário
 
 * ONG
 
+>> nome
+
+>> credencial
+
+>> localização
+
 * empresa parceira
+
+>> nome
+
+>> credencial
+
+>> localização
 
 * proposta
 
-* afiliação
+>> valor
 
 * campanha
 
+>> nome
+
+>> período
+
 * doação
 
-* candidatura
+>> tipo
 
 * voluntário
 
+>> nome
+
+>> credencial
+
 * transação
+
+>> tipo
 
 * comprovante
 
+>> data
+
+>> validade
+
 * governo
 
+>> postos de atendimento
+
 * perfil
+
+>> nome
+
+>> descrição
+
+>> avaliação
