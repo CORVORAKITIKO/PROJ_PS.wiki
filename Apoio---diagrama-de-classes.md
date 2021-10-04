@@ -69,28 +69,34 @@
 
 **Classes adequadas:**
 
-*
+* conta
 
-*
+* documentação
 
-*
+* contribuição
 
-*
+* avaliação
 
-*
+* ONG
 
-*
+* empresa parceira
 
-*
+* proposta
 
-*
+* afiliação
 
-*
+* campanha
 
-*
+* doação
 
-*
+* candidatura
 
-*
+* voluntário
 
-*
+* transação
+
+* comprovante
+
+* governo
+
+* perfil
