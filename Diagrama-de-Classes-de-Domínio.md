@@ -1,4 +1,4 @@
 ***Segue diagrama:***
 
-Diagrama de Classes de Domínio ... [link](https://media.discordapp.net/attachments/654447324873097256/913795080765202492/unknown.png?width=645&height=468)
-![Diagrama...](https://media.discordapp.net/attachments/654447324873097256/913795080765202492/unknown.png?width=645&height=468)
+Diagrama de Classes de Domínio ... [link](https://cdn.discordapp.com/attachments/894969286177742938/913963250742362132/diagrama_classes_de_dominio.drawio.png)
+![Diagrama...](https://cdn.discordapp.com/attachments/894969286177742938/913963250742362132/diagrama_classes_de_dominio.drawio.png)
