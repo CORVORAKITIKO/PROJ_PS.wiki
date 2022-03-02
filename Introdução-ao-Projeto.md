@@ -1,0 +1,3 @@
+**Bem-vindo a WIKI do nosso projeto da disciplina de Engenharia de Software.**
+
+Nosso projeto se espelha em alguns hotspots que já foram explorados por softwares como 'Notion' e 'Trello'; dentro do sistema organizacional ainda é possível notar que a otimização na comunicação e na própria gestão de processos e projetos é muito pobre, mesmo com a existência destes softwares, portanto espelhamos o tipo de software a ser criado nesse contexto.
