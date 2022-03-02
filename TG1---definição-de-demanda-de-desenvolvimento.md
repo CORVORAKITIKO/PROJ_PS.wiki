@@ -1,33 +1,33 @@
 ***PERGUNTAS:***
-> 1. O problema ou oportunidade percebida
+* 1. O problema ou oportunidade percebida
 
->> E ae brow
+> E ae brow
 
-> 2. A razão ou justificativa para esta demanda
+* 2. A razão ou justificativa para esta demanda
 
->>
+>
 
-> 3. A descrição sucinta do produto de software que será produzido
+* 3. A descrição sucinta do produto de software que será produzido
 
->>
+>
 
-> 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto
+* 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto
 
->>
+>
 
-> 5. Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto
+* 5. Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto
 
->>
+>
 
-> 6. Descreva quais recursos a equipe dispõe para este desenvolvimento
+* 6. Descreva quais recursos a equipe dispõe para este desenvolvimento
 
->>
+>
 
-> 7. Identifique os principais critérios de qualidade para o produto
+* 7. Identifique os principais critérios de qualidade para o produto
 
->>
+>
 
-> 8. Avalie os riscos
+* 8. Avalie os riscos
 
->>
+>
 
