@@ -5,7 +5,7 @@
 
 * A razão ou justificativa para esta demanda
 
-> 
+> As ONGs necessitam se modernizar, e centralizar tudo em uma única plataforma. Unindo empresas, doadores a ela. Para otimizar tempo e facilitar a vida de voluntários e pessoas.
 
 * A descrição sucinta do produto de software que será produzido
 
@@ -17,11 +17,15 @@
 
 * Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto
 
->
+>   Fase de diagnóstico: Abrangência do problema e da solução
+    Concepção: Precisamos entender os problemas e definir como resolveremos
+    Levantamento e análise de requisitos: Levantaremos o que vamos precisar para desenvolver.
+    Fase de desenvolvimento: Nessa etapa vamos construir o software
+    Etapa de manutenção: Arrumaremos bugs, e faremos melhorias
 
 * Descreva quais recursos a equipe dispõe para este desenvolvimento
 
->
+> Tempo. Dedicaremos tempo ao projeto
 
 * Identifique os principais critérios de qualidade para o produto
 
