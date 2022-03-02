@@ -20,21 +20,18 @@ WIKI DE PROJETO | MINI CURRÍCULOS E INTEGRANTES
 > Perfil no Moodle [link](https://graduacao.mackenzie.br/user/profile.php?id=3076)
 
 * FORMAÇÃO ACADÊMICA 
-> Ensino Médio Completo - 
+> Ensino Médio Completo - Colégio Objetivo
 
 > Ensino Superior - Universidade Presbiteriana Mackenzie – Bacharel em Ciência da Computação
 * ATUAÇÃO PROFISSIONAL 
-> nenhuma
+> Desenvolvedor Front-End
 * INTERESSES PESSOAIS 
-> esportes (tênis, muay thai, futebol, tênis de mesa) 
+> músicas 
 
-> videogames
+> basquete
 
-> filmes
 * ÁREAS DE INTERESSE 
-> desenvolvimento de software 
-
-> desenvolvimento web
+> desenvolvimento Front-End
 
 **NICOLAS KANAMARU DE OLIVEIRA | TIA: 32050631**
 > Perfil no Moodle [link](https://graduacao.mackenzie.br/user/profile.php?id=9108)
