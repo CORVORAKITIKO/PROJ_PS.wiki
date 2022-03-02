@@ -16,11 +16,11 @@ WIKI DE PROJETO | MINI CURRÍCULOS E INTEGRANTES
 * ÁREAS DE INTERESSE 
 > indefinido
 
-**GUILHERME DA COSTA SAMPAIO PINTO | TIA: 32011059**
-> Perfil no Moodle [link](https://graduacao.mackenzie.br/user/profile.php?id=23482)
+**GUSTAVO DUARTE ALVES | TIA: 32081286**
+> Perfil no Moodle [link](https://graduacao.mackenzie.br/user/profile.php?id=3076)
 
 * FORMAÇÃO ACADÊMICA 
-> Ensino Médio Completo - Colégio Santa Clara 
+> Ensino Médio Completo - 
 
 > Ensino Superior - Universidade Presbiteriana Mackenzie – Bacharel em Ciência da Computação
 * ATUAÇÃO PROFISSIONAL 
