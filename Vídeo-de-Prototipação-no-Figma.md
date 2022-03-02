@@ -1,1 +1,0 @@
-[![Assista ao vídeo!](http://i1.ytimg.com/vi/JVQFyHn3x5M/default.jpg)](https://youtu.be/JVQFyHn3x5M)
