@@ -43,7 +43,7 @@ WIKI DE PROJETO | MINI CURRÍCULOS E INTEGRANTES
 * ATUAÇÃO PROFISSIONAL
 > estagiário de Infraestrutura de TI - Bradesco
 * INTERESSES PESSOAIS 
-> esportes (taekwondo) 
+> esportes (handebol e futebol americano) 
 
 > música
 * ÁREAS DE INTERESSE 
