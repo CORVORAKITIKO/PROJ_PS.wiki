@@ -25,3 +25,7 @@
 * Para manutenção própria deve haver na plataforma um histórico de transações e períodos de serviço realizados pelo doador/voluntário
 
 * Junto ao histórico a plataforma deve redirecionar o usuário para emissão do comprovante de doação pelos órgãos governamentais que atuam na/nas ONG/ONGs
+
+[TG2_requisitos.xlsx](https://github.com/CORVORAKITIKO/PROJ_PS/files/8363112/TG2_requisitos.xlsx)
+
+
