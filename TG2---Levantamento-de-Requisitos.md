@@ -1,6 +1,6 @@
 ***Requisitos consolidados e priorizados:***
 
-**Colocaremos um arquivo 'excel' para deixar como solicitado no Moodle, porém vamos deixar aqui também escrito para acompanhamento do projeto pelo GIT**
+**Colocaremos um arquivo 'excel' para mostrar os requisitos como solicitado no Moodle, porém vamos deixar aqui também escrito para acompanhamento do projeto pelo GIT**
 
 * Os usuários devem ser separados por grupos que definem o que podem ou não fazer na plataforma
 
