@@ -2,7 +2,7 @@
 
 > Segue: [grafo.link](https://cdn.discordapp.com/attachments/970653262661419102/979375453666168832/TG4_GRAFO.PNG)
 
-*Segue tabela de testes com os resultados:*
+*Acesse tabela de testes com os resultados:*
 
-> [TG4_tabela.xlsx](https://github.com/CORVORAKITIKO/PROJ_PS/files/8779378/TG4_tabela.xlsx)
+> Segue: [TG4_tabela.xlsx](https://github.com/CORVORAKITIKO/PROJ_PS/files/8779378/TG4_tabela.xlsx)
  
