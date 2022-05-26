@@ -4,4 +4,5 @@
 
 *Segue tabela de testes com os resultados:*
 
-> 
+> [TG4_tabela.xlsx](https://github.com/CORVORAKITIKO/PROJ_PS/files/8779378/TG4_tabela.xlsx)
+ 
